@@ -3,5 +3,9 @@
     "snowman": {
         "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/ce59dbd21417c67dee81404118a846a57968fbe7",
         "neoforge": "https://github.com/neoforged/Snowman/commit/5d1efcd1f4d6388eec3a0312f3bbcf2bf92c2568"
+    },
+    "videos": {
+        "main": "https://www.youtube.com/watch?v=UDuUQlrn2DY",
+        "pack": "https://www.youtube.com/watch?v=9hJ0YA2O2Oc"
     }
 }

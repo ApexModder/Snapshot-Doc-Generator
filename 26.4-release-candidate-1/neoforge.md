@@ -7,7 +7,7 @@
 - **SnowMan**: <https://github.com/neoforged/Snowman/commit/ca27a1f318259061ae25ad6a3baa9fe5884b8df5>
 
 **SlicedLimes Videos**:
-- **Main**: N/A
-- **Pack**: N/A
+- **Main**: https://www.youtube.com/watch?v=2axjuPJoBEE
+- **Pack**: https://www.youtube.com/watch?v=YR-_CO7bibI
 
 ||<@&1067092163520909374>||

@@ -8,5 +8,5 @@
 -# _Ping Mikey for access_
 
 **SlicedLimes Videos**:
-- **Main**: N/A
-- **Pack**: N/A
+- **Main**: https://www.youtube.com/watch?v=2axjuPJoBEE
+- **Pack**: https://www.youtube.com/watch?v=YR-_CO7bibI

@@ -4,5 +4,8 @@
         "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/c57fa5bb8dedd7ffef38c603ed53ebc6904c50fb",
         "neoforge": "https://github.com/neoforged/Snowman/commit/a78e141d9d0100b534690a70b2fb750d4e32d83d"
     },
+    "videos": {
+        "main": "https://www.youtube.com/watch?v=tAkdKbpn8sc"
+    },
     "drop": "Deep Freeze"
 }

@@ -1,4 +1,16 @@
 {
+    "26.4": {
+        "drop": "Deep Freeze",
+        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "snowman": {
+            "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/c57fa5bb8dedd7ffef38c603ed53ebc6904c50fb",
+            "neoforge": "https://github.com/neoforged/Snowman/commit/a78e141d9d0100b534690a70b2fb750d4e32d83d"
+        },
+        "videos": {
+            "main": null,
+            "pack": null
+        }
+    },
     "26.4-release-candidate-2": {
         "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
         "snowman": {

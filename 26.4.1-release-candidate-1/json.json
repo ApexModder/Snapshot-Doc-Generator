@@ -3,5 +3,8 @@
     "snowman": {
         "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/591c3bf2ef8b79043a801ecded941a191c8dffc9",
         "neoforge": "https://github.com/neoforged/Snowman/commit/47796f6b446241881725af801da474126a0fe8fd"
+    },
+    "videos": {
+        "main": "https://www.youtube.com/watch?v=6pJYsOxsSnU"
     }
 }

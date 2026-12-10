@@ -1,6 +1,6 @@
 # 26.4-release-candidate-2
 
-- **Primer**: <https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md>
+- **Primer**: <https://github.com/neoforged/.github/blob/main/primers/26.4/index.md>
 - **Article**: https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2
 - **Wiki**: https://minecraft.wiki/w/Java_Edition_26.4_Release_Candidate_2
 - **Changelog**: <https://misode.github.io/versions/?id=26.4-rc2>

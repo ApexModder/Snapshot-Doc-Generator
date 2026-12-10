@@ -1,6 +1,6 @@
 {
     "26.4.1-release-candidate-1": {
-        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
+        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/5b08d680f19838424cb3340643198a54b12c3846/primers/26.4.1/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/591c3bf2ef8b79043a801ecded941a191c8dffc9",
             "neoforge": "https://github.com/neoforged/Snowman/commit/47796f6b446241881725af801da474126a0fe8fd"

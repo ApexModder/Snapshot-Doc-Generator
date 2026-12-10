@@ -1,7 +1,18 @@
 {
+    "26.4.1-release-candidate-1": {
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
+        "snowman": {
+            "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/591c3bf2ef8b79043a801ecded941a191c8dffc9",
+            "neoforge": "https://github.com/neoforged/Snowman/commit/47796f6b446241881725af801da474126a0fe8fd"
+        },
+        "videos": {
+            "main": null,
+            "pack": null
+        }
+    },
     "26.4": {
         "drop": "Deep Freeze",
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/c57fa5bb8dedd7ffef38c603ed53ebc6904c50fb",
             "neoforge": "https://github.com/neoforged/Snowman/commit/a78e141d9d0100b534690a70b2fb750d4e32d83d"
@@ -12,7 +23,7 @@
         }
     },
     "26.4-release-candidate-2": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/048af679eb722c9816c35fc2f9269c7eb25a5c52",
             "neoforge": "https://github.com/neoforged/Snowman/commit/e966407a4c57dd8fc23259edb8a69cd2376b22ec"
@@ -23,7 +34,7 @@
         }
     },
     "26.4-release-candidate-1": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/67ba295614e2456a4fc559f97ab89bd1d5f0b673",
             "neoforge": "https://github.com/neoforged/Snowman/commit/ca27a1f318259061ae25ad6a3baa9fe5884b8df5"
@@ -34,7 +45,7 @@
         }
     },
     "26.4-pre-release-3": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/f014935e54ad69e3e08110379c9cf7c42c994040",
             "neoforge": "https://github.com/neoforged/Snowman/commit/bb500cb024d44ae857f1bf3a08065a805a2ce466"
@@ -45,7 +56,7 @@
         }
     },
     "26.4-pre-release-2": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/ce59dbd21417c67dee81404118a846a57968fbe7",
             "neoforge": "https://github.com/neoforged/Snowman/commit/5d1efcd1f4d6388eec3a0312f3bbcf2bf92c2568"
@@ -56,7 +67,7 @@
         }
     },
     "26.4-pre-release-1": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/3372cd0ecaad7cd616267139b19b177502fe5293",
             "neoforge": "https://github.com/neoforged/Snowman/commit/6cfd7de16c80b2f09416dd139a2062ca1723e65d"
@@ -67,7 +78,7 @@
         }
     },
     "26.4-snapshot-10": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/df8fb43e95787a950d702f9ec46db0fc7e6ed873",
             "neoforge": "https://github.com/neoforged/Snowman/commit/27907e866be2ec141b09e038fb351c8f35403915"
@@ -78,14 +89,14 @@
         }
     },
     "26.4-snapshot-9": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/52ad85267c47b7e1a3ec77abdfbd64a1382a9c27",
             "neoforge": "https://github.com/neoforged/Snowman/commit/adabc321bb071118a5526569c00920fad96eda36"
         }
     },
     "26.4-snapshot-8": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/2eb1d3d2ade581971ce82a97248623feeda5f346",
             "neoforge": "https://github.com/neoforged/Snowman/commit/b0298d6feb2501c6549f573e7e9cd889fd66a248"
@@ -96,7 +107,7 @@
         }
     },
     "26.4-snapshot-7": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/dfd3027239c731f27d8d9811e7b4b5281e671407",
             "neoforge": "https://github.com/neoforged/Snowman/commit/b167f393c5e1722bfd76f36fdcfd5178df05e97a"
@@ -107,7 +118,7 @@
         }
     },
     "26.4-snapshot-6": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/9cffdbc1c11905666ba2719fb122c55a9ef63cc4",
             "neoforge": "https://github.com/neoforged/Snowman/commit/d74e30cdbbb1cc43eae7596bbdaba2f4a1b8cf21"
@@ -118,7 +129,7 @@
         }
     },
     "26.4-snapshot-5": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/cd98c88e00abdb0a59712109e2c4d0e4e210402b",
             "neoforge": "https://github.com/neoforged/Snowman/commit/2af09c71770701e2057ed1cb94755877f6b794d2"
@@ -129,7 +140,7 @@
         }
     },
     "26.4-snapshot-4": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/c797e45126a0db4c68befe63cf005c99c03ce9c2",
             "neoforge": "https://github.com/neoforged/Snowman/commit/39142bbc90c8376edcbe647e7eba97f8640f7d0e"
@@ -140,7 +151,7 @@
         }
     },
     "26.4-snapshot-3": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/7f4f84f63e55e54107dc9e0808516787788a832b",
             "neoforge": "https://github.com/neoforged/Snowman/commit/bde2bee7e89002c96cd515360ab25f719f346c35"
@@ -151,7 +162,7 @@
         }
     },
     "26.4-snapshot-2": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/b62d33fe2562ca422c58b3c5ee5b10bd21f93052",
             "neoforge": "https://github.com/neoforged/Snowman/commit/ecdb8e33515e9ad435be2dae20a7384cd866383a"
@@ -162,7 +173,7 @@
         }
     },
     "26.4-snapshot-1": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/f4be0d6eaacc4f15a1318624cbae107ac9418b51",
             "neoforge": "https://github.com/neoforged/Snowman/commit/8f35239268e58e575c1f1f84ca58d6e083907331"

@@ -1,4 +1,15 @@
 {
+    "26.4.1-release-candidate-2": {
+        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4.1/primers/26.4.1/index.md",
+        "snowman": {
+            "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/9ff71366bcec209e434c181b91d52bac6c82965f",
+            "neoforge": "https://github.com/neoforged/Snowman/commits/snapshots"
+        },
+        "videos": {
+            "main": null,
+            "pack": null
+        }
+    },
     "26.4.1-release-candidate-1": {
         "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4.1/primers/26.4.1/index.md",
         "snowman": {

@@ -15,5 +15,5 @@
 - **ForgeCraft**: <https://github.com/forgecraft/minecraft-sources/commit/acf135013e6db8c835772b4f9105499f14126f33>
 
 ### Update Videos
-- **Main**: N/A
+- **Main**: <https://www.youtube.com/watch?v=BRHMJHrRvSk>
 - **Resource/Data Pack**: N/A

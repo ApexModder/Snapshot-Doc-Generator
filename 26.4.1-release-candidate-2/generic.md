@@ -11,9 +11,9 @@
 - **Changelog**: <https://misode.github.io/versions/?id=26.4.1-rc2>
 
 ### SnowMan
-- **NeoForge**: <https://github.com/neoforged/Snowman/commits/snapshots>
+- **NeoForge**: <https://github.com/neoforged/Snowman/commit/6af43e8121b7d38b7dadeb16d3074c7d03b53197>
 - **ForgeCraft**: <https://github.com/forgecraft/minecraft-sources/commit/9ff71366bcec209e434c181b91d52bac6c82965f>
 
 ### Update Videos
-- **Main**: N/A
+- **Main**: <https://www.youtube.com/watch?v=p0Rz3G-cJ4U>
 - **Resource/Data Pack**: N/A

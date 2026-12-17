@@ -1,7 +1,7 @@
 {
     "26.4.1": {
         "drop": "Hotfix",
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4.1/primers/26.4.1/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4.1/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/d868399b5661deb5fd121bd7e4adf68df122ae82",
             "neoforge": "https://github.com/neoforged/Snowman/commit/e27dbbbd37ec79bf7e9592edcf41271c4d884a56"
@@ -12,7 +12,7 @@
         }
     },
     "26.4.1-release-candidate-4": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4.1/primers/26.4.1/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4.1/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/01617fc0ba3045878696e885247142549eaf3f61",
             "neoforge": "https://github.com/neoforged/Snowman/commit/76356a1d0a9ed1a8ba903f75db8cd44ad9ea949b"
@@ -23,7 +23,7 @@
         }
     },
     "26.4.1-release-candidate-3": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4.1/primers/26.4.1/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4.1/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/acf135013e6db8c835772b4f9105499f14126f33",
             "neoforge": "https://github.com/neoforged/Snowman/commit/9f3f28fbb5377153bebd6446925af132bf7c2125"
@@ -34,7 +34,7 @@
         }
     },
     "26.4.1-release-candidate-2": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4.1/primers/26.4.1/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4.1/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/9ff71366bcec209e434c181b91d52bac6c82965f",
             "neoforge": "https://github.com/neoforged/Snowman/commit/6af43e8121b7d38b7dadeb16d3074c7d03b53197"
@@ -45,7 +45,7 @@
         }
     },
     "26.4.1-release-candidate-1": {
-        "primer": "https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4.1/primers/26.4.1/index.md",
+        "primer": "https://github.com/neoforged/.github/blob/main/primers/26.4.1/index.md",
         "snowman": {
             "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/591c3bf2ef8b79043a801ecded941a191c8dffc9",
             "neoforge": "https://github.com/neoforged/Snowman/commit/47796f6b446241881725af801da474126a0fe8fd"

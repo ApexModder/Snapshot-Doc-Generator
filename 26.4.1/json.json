@@ -4,5 +4,8 @@
         "forgecraft": "https://github.com/forgecraft/minecraft-sources/commit/d868399b5661deb5fd121bd7e4adf68df122ae82",
         "neoforge": "https://github.com/neoforged/Snowman/commit/e27dbbbd37ec79bf7e9592edcf41271c4d884a56"
     },
+    "videos": {
+        "main": "https://www.youtube.com/watch?v=PDeDsg9qDVg"
+    },
     "drop": "Hotfix"
 }
